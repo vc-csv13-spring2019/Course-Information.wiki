@@ -50,7 +50,7 @@ Once you've completed this step your code will be in the cloud on GitHub in your
 
 ### Getting the Results
 
-As part of the push Git hook, a build is created on a server out in the cloud and your code is compiled and the GTest target is run
+After the push completes, a server out in the cloud builds your code is compiled and the GTest target is run
 to determine your score for the assignment, sans any points I might assign for style and correctness. You will see a message in the [#builds](https://vc-csv13-spring2019.slack.com/messages/CFBKTRAAU) channel that contains a link to the results. The build log should look similar to the following, if all goes well:
 
 ```
